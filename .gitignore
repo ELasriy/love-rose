@@ -155,3 +155,11 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Private visual references
+/references/
+/reference/
+
+# Local browser verification
+/test-results/
+/playwright-report/

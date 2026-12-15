@@ -1,0 +1,95 @@
+// Subsets of Noto, served locally. See public/assets/fonts/OFL.txt.
+export const fonts = [
+  [
+    "Arabic",
+    "ar ary fa ps ur"
+  ],
+  [
+    "Hebrew",
+    "he yi"
+  ],
+  [
+    "Devanagari",
+    "hi mr ne"
+  ],
+  [
+    "Bengali",
+    "bn as"
+  ],
+  [
+    "Gurmukhi",
+    "pa"
+  ],
+  [
+    "Gujarati",
+    "gu"
+  ],
+  [
+    "Oriya",
+    "or"
+  ],
+  [
+    "Sinhala",
+    "si"
+  ],
+  [
+    "Tamil",
+    "ta"
+  ],
+  [
+    "Telugu",
+    "te"
+  ],
+  [
+    "Kannada",
+    "kn"
+  ],
+  [
+    "Malayalam",
+    "ml"
+  ],
+  [
+    "Myanmar",
+    "my"
+  ],
+  [
+    "Thai",
+    "th"
+  ],
+  [
+    "Lao",
+    "lo"
+  ],
+  [
+    "Khmer",
+    "km"
+  ],
+  [
+    "Japanese",
+    "ja"
+  ],
+  [
+    "Korean",
+    "ko"
+  ],
+  [
+    "Chinese",
+    "zh yue"
+  ],
+  [
+    "Ethiopic",
+    "am"
+  ],
+  [
+    "Armenian",
+    "hy"
+  ],
+  [
+    "Georgian",
+    "ka"
+  ],
+  [
+    "Serif",
+    "fr en es it de pt tr ru el nl sv pl ro uk be bg sr hr mk sl cs sk hu no da fi is fo et lv lt ga gd cy br eu ca gl oc co rm mt sq az kk ky uz tk tt mn tg ku vi id ms jv su tl ceb ilo sw af zu xh st tn sn ny rw lg so ha yo ig wo mg mi haw sm to fj ht qu gn nv lb"
+  ]
+];
